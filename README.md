@@ -1,2 +1,2 @@
-# calories
+# Calories
 calories_prediction
